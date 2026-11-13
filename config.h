@@ -8,7 +8,7 @@
 #define MAX_BLOCK_OUTPUT_LENGTH 45
 
 // Control whether blocks are clickable.
-#define CLICKABLE_BLOCKS 0
+#define CLICKABLE_BLOCKS 1
 
 // Control whether a leading delimiter should be prepended to the status.
 #define LEADING_DELIMITER 0
@@ -18,10 +18,12 @@
 
 // Define blocks for the status feed as X(icon, cmd, interval, signal).
 #define BLOCKS(X) \
-    X("", "$HOME/.local/bin/statusbar/cpu", 2, 4) \
-    X("", "$HOME/.local/bin/statusbar/ram", 5, 5) \
-    X("󰕾 ", "$HOME/.local/bin/statusbar/volume", 5, 3) \
-    X("", "$HOME/.local/bin/statusbar/battery", 30, 6) \
-    X("", "date '+%H:%M'", 1, 1) \
+    X("", "sb-cpu",       2,  4) \
+    X("", "sb-ram",       5,  5) \
+    X("", "sb-volume",    0,  3) \
+    X("", "sb-bluetooth", 5,  0) \
+    X("", "sb-network",   5,  7) \
+    X("", "sb-battery",  30,  6) \
+    X("", "date '+%H:%M'", 1,  1)
 
 #endif  // CONFIG_H
