@@ -18,6 +18,7 @@
 
 // Define blocks for the status feed as X(icon, cmd, interval, signal).
 #define BLOCKS(X) \
+    X("", "sb-updates", 1800, 2) \
     X("", "sb-cpu",       2,  4) \
     X("", "sb-ram",       5,  5) \
     X("", "sb-disk",     30,  8) \
