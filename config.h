@@ -18,14 +18,17 @@
 
 // Define blocks for the status feed as X(icon, cmd, interval, signal).
 #define BLOCKS(X) \
-    X("", "sb-updates", 1800, 2) \
-    X("", "sb-cpu",       2,  4) \
-    X("", "sb-ram",       5,  5) \
-    X("", "sb-disk",     30,  8) \
-    X("", "sb-volume",    0,  3) \
-    X("", "sb-bluetooth", 5,  0) \
-    X("", "sb-network",   5,  7) \
-    X("", "sb-battery",  30,  6) \
-    X("", "sb-clock",    10,  1)
+    X("", "sb-torrent",  20,  7) \
+    X("", "sb-news",      0,  6) \
+    X("", "sb-mailbox", 180, 12) \
+    X("", "sb-packages", 1800,  2) \
+    X("", "sb-cpu",        2,  4) \
+    X("", "sb-ram",        5,  5) \
+    X("", "sb-disk",      30,  8) \
+    X("", "sb-volume",     0,  3) \
+    X("", "sb-bluetooth",  5,  0) \
+    X("", "sb-network",    5,  7) \
+    X("", "sb-battery",   30,  6) \
+    X("", "sb-clock",     10,  1)
 
 #endif  // CONFIG_H
