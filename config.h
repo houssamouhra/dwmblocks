@@ -18,6 +18,7 @@
 
 // Define blocks for the status feed as X(icon, cmd, interval, signal).
 #define BLOCKS(X) \
+    X("", "sb-music", 0, 11) \
     X("", "sb-torrent",  20,  7) \
     X("", "sb-news",      0,  6) \
     X("", "sb-mailbox", 180, 12) \
